@@ -13,7 +13,7 @@ namespace Практика_7.ValidationRules
         public override ValidationResult Validate(object value, CultureInfo cultureInfo)
         {
             var input = (value ?? "").ToString().Trim();
-            for(int i = 0; i < input.Count(); i++)
+            for (int i = 0; i < input.Count(); i++)
             {
                 if (!Char.IsLetter(input[i]))
                 {

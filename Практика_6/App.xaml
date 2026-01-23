@@ -7,17 +7,25 @@
     <Application.Resources>
         <ResourceDictionary>
             <ResourceDictionary.MergedDictionaries>
-                <materialDesign:BundledTheme BaseTheme="Dark" PrimaryColor="DeepPurple" SecondaryColor="Lime"/>
-                <ResourceDictionary Source="pack://application:,,,/MaterialDesignThemes.Wpf;component/Themes/MaterialDesign3.Defaults.xaml"/>
-                <!--<ResourceDictionary Source="/Styles/Colors/DefaultColor.xaml"/>
-                <ResourceDictionary Source="/Styles/UI/Button.xaml"/>
-                <ResourceDictionary Source="/Styles/UI/TextBox.xaml"/>
-                <ResourceDictionary Source="/Styles/UI/Label.xaml"/>
-                <ResourceDictionary Source="/Styles/UI/ListView.xaml"/>
-                <ResourceDictionary Source="/Styles/UI/TextBlock.xaml"/>
+                <materialDesign:BundledTheme BaseTheme="Light" PrimaryColor="DeepPurple" SecondaryColor="Lime"/>
+                <ResourceDictionary Source="pack://application:,,,/MaterialDesignThemes.Wpf;component/Themes/MaterialDesignTheme.Light.xaml"/>
+                <ResourceDictionary Source="/Styles/Colors/DefaultColor.xaml"/>
+
+
                 <ResourceDictionary Source="/Styles/UI/Window.xaml"/>
-                <ResourceDictionary Source="/Styles/UI/Menu_Style.xaml"/>-->
+
+                <ResourceDictionary Source="/Styles/UI/Button.xaml"/>
+                <ResourceDictionary Source="/Styles/UI/Label.xaml"/>
+
+                <ResourceDictionary Source="/Styles/UI/ListView.xaml"/>
+
+                <ResourceDictionary Source="/Styles/UI/TextBox.xaml"/>
+
+
+                <ResourceDictionary Source="/Styles/UI/TextBlock.xaml"/>
+                <ResourceDictionary Source="/Styles/UI/Menu_Style.xaml"/>
             </ResourceDictionary.MergedDictionaries>
+
         </ResourceDictionary>
     </Application.Resources>
 </Application>

@@ -5,16 +5,17 @@
       xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
       xmlns:local="clr-namespace:Практика_7.Pages"
       xmlns:validators="clr-namespace:Практика_7.ValidationRules"
+      xmlns:m="http://materialdesigninxaml.net/winfx/xaml/themes"
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
       
       Title="Registration">
 
     <Grid>
-        <Grid Width="500" Height="260" VerticalAlignment="Top" HorizontalAlignment="Left" x:Name="regForm">
+        <Grid Width="500" Height="330" VerticalAlignment="Top" HorizontalAlignment="Left" x:Name="regForm">
             <Grid.RowDefinitions>
                 <RowDefinition Height="0"/>
-                <RowDefinition Height="225"/>
+                <RowDefinition Height="280"/>
                 <RowDefinition Height="*"/>
             </Grid.RowDefinitions>
             <Grid Grid.Row="1" Margin="10">
@@ -40,7 +41,7 @@
                             <ColumnDefinition Width="*"/>
                         </Grid.ColumnDefinitions>
                         <Label Grid.Row="0" Grid.Column="0">Имя:</Label>
-                        <TextBox Name="Name" Grid.Row="0" Grid.ColumnSpan="3" Grid.Column="1" >
+                        <TextBox m:HintAssist.Hint="Name" Name="Name" Grid.Row="0" Grid.ColumnSpan="3" Grid.Column="1" >
                             <TextBox.Text>
                                 <Binding Path="Name" UpdateSourceTrigger="PropertyChanged">
                                     <Binding.ValidationRules>
@@ -53,12 +54,12 @@
                         <ItemsControl Grid.Row="0" Foreground="Red" FontSize="16" ItemsSource="{Binding ElementName=Name, Path=(Validation.Errors)}">
                             <ItemsControl.ItemTemplate>
                                 <DataTemplate>
-                                    <TextBlock Style="{StaticResource Validation}" Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                                    <TextBlock Background="{DynamicResource ValidError_back}" Foreground="{DynamicResource ValidError_Border}" Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
                                 </DataTemplate>
                             </ItemsControl.ItemTemplate>
                         </ItemsControl>
                         <Label Grid.Row="1" Grid.Column="0" >Фамилия:</Label>
-                        <TextBox Name="LName" Grid.Row="1" Grid.ColumnSpan="3" Grid.Column="1" >
+                        <TextBox m:HintAssist.Hint="LName" Name="LName" Grid.Row="1" Grid.ColumnSpan="3" Grid.Column="1" >
                             <TextBox.Text>
                                 <Binding Path="Last_Name" UpdateSourceTrigger="PropertyChanged">
                                     <Binding.ValidationRules>
@@ -71,12 +72,12 @@
                         <ItemsControl Grid.Row="1" Foreground="Red" FontSize="16" ItemsSource="{Binding ElementName=LName, Path=(Validation.Errors)}">
                             <ItemsControl.ItemTemplate>
                                 <DataTemplate>
-                                    <TextBlock Style="{StaticResource Validation}" Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                                    <TextBlock Background="{DynamicResource ValidError_back}" Foreground="{DynamicResource ValidError_Border}" Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
                                 </DataTemplate>
                             </ItemsControl.ItemTemplate>
                         </ItemsControl>
                         <Label Grid.Row="2" Grid.Column="0">Отчество:</Label>
-                        <TextBox Name="MName" Grid.Row="2" Grid.ColumnSpan="3" Grid.Column="1" >
+                        <TextBox m:HintAssist.Hint="MName" Name="MName" Grid.Row="2" Grid.ColumnSpan="3" Grid.Column="1" >
                             <TextBox.Text>
                                 <Binding Path="Middle_Name" UpdateSourceTrigger="PropertyChanged">
                                     <Binding.ValidationRules>
@@ -90,13 +91,13 @@
                         <ItemsControl Grid.Row="2" Foreground="Red" FontSize="16" ItemsSource="{Binding ElementName=MName, Path=(Validation.Errors)}">
                             <ItemsControl.ItemTemplate>
                                 <DataTemplate>
-                                    <TextBlock Style="{StaticResource Validation}" Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                                    <TextBlock Background="{DynamicResource ValidError_back}" Foreground="{DynamicResource ValidError_Border}" Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
                                 </DataTemplate>
                             </ItemsControl.ItemTemplate>
                         </ItemsControl>
                         <Label Grid.Row="3" Grid.Column="0" >Специальность:</Label>
                         <TextBox  Grid.Row="3" Grid.Column="1" Grid.ColumnSpan="3" Text="{Binding Specialisation, UpdateSourceTrigger=PropertyChanged}"></TextBox>
-                        <TextBox Name="Phone" Grid.Row="3" Grid.ColumnSpan="3" Grid.Column="1" >
+                        <TextBox m:HintAssist.Hint="Spec" Name="Phone" Grid.Row="3" Grid.ColumnSpan="3" Grid.Column="1" >
                             <TextBox.Text>
                                 <Binding Path="Specialisation" UpdateSourceTrigger="PropertyChanged">
                                     <Binding.ValidationRules>
@@ -108,12 +109,12 @@
                         <ItemsControl Grid.Row="3" Foreground="Red" FontSize="16" ItemsSource="{Binding ElementName=Phone, Path=(Validation.Errors)}">
                             <ItemsControl.ItemTemplate>
                                 <DataTemplate>
-                                    <TextBlock Style="{StaticResource Validation}" Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                                    <TextBlock Background="{DynamicResource ValidError_back}" Foreground="{DynamicResource ValidError_Border}" Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
                                 </DataTemplate>
                             </ItemsControl.ItemTemplate>
                         </ItemsControl>
                         <Label Grid.Row="4" Grid.Column="0" >Пароль:</Label>
-                        <TextBox Name="Pass" Grid.Row="4" Grid.ColumnSpan="3" Grid.Column="1" >
+                        <TextBox m:HintAssist.Hint="Pass" Name="Pass" Grid.Row="4" Grid.ColumnSpan="3" Grid.Column="1" >
                             <TextBox.Text>
                                 <Binding Path="Password" UpdateSourceTrigger="PropertyChanged">
                                     <Binding.ValidationRules>
@@ -126,12 +127,12 @@
                         <ItemsControl Grid.Row="4" Foreground="Red" FontSize="16" ItemsSource="{Binding ElementName=Pass, Path=(Validation.Errors)}">
                             <ItemsControl.ItemTemplate>
                                 <DataTemplate>
-                                    <TextBlock Style="{StaticResource Validation}" Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                                    <TextBlock Background="{DynamicResource ValidError_back}" Foreground="{DynamicResource ValidError_Border}" Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
                                 </DataTemplate>
                             </ItemsControl.ItemTemplate>
                         </ItemsControl>
                         <Label Grid.Row="5" Grid.Column="0" Content=" Подтвердите Пароль:"></Label>
-                        <TextBox Name="Pass_Cor" Grid.Row="5" Grid.ColumnSpan="3" Grid.Column="1" >
+                        <TextBox m:HintAssist.Hint="Passцщкв" Name="Pass_Cor" Grid.Row="5" Grid.ColumnSpan="3" Grid.Column="1" >
                             <TextBox.Text>
                                 <Binding Path="Cor_Password" UpdateSourceTrigger="PropertyChanged">
                                     <Binding.ValidationRules>
@@ -144,7 +145,7 @@
                         <ItemsControl Grid.Row="5" Foreground="Red" FontSize="16" ItemsSource="{Binding ElementName=Pass_Cor, Path=(Validation.Errors)}">
                             <ItemsControl.ItemTemplate>
                                 <DataTemplate>
-                                    <TextBlock Style="{StaticResource Validation}" Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
+                                    <TextBlock Background="{DynamicResource ValidError_back}" Foreground="{DynamicResource ValidError_Border}" Text="{Binding ErrorContent}" TextWrapping="Wrap"/>
                                 </DataTemplate>
                             </ItemsControl.ItemTemplate>
                         </ItemsControl>
@@ -153,7 +154,7 @@
 
             </Grid>
             <StackPanel Grid.Row="3" Orientation="Horizontal" Grid.ColumnSpan="3">
-                <Button  Width="150" Click="Regist" Style="{DynamicResource Add_Button}">Зарегестрироваться</Button>
+                <Button Style="{DynamicResource Add_Button}" Width="150" Click="Regist" >Зарегестрироваться</Button>
                 <Button  Width="150" Click="Log_in">Войти</Button>
             </StackPanel>
         </Grid>

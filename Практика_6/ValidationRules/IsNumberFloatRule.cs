@@ -14,6 +14,10 @@ namespace Практика_7.ValidationRules
         cultureInfo)
         {
             var input = (value ?? "").ToString().Trim();
+            if (string.IsNullOrEmpty(input))
+            {
+                return ValidationResult.ValidResult;
+            }
             if (!float.TryParse(input, out float floatValue))
             {
                 return new ValidationResult(false, "Необходимо ввести число");

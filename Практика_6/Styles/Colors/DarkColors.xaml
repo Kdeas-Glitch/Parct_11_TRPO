@@ -1,13 +1,25 @@
 ﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
-    <SolidColorBrush x:Key="ButtonBackground" Color="LightBlue"/>
+    <SolidColorBrush x:Key="ButtonBackground" Color="#33B8B1"/>
     <SolidColorBrush x:Key="ButtonHover" Color="Black"/>
     <SolidColorBrush x:Key="ButtonPressed" Color="Gray"/>
     <SolidColorBrush x:Key="ButtonForeground" Color="Black"/>
     <SolidColorBrush x:Key="ButtonBorder" Color="Green"/>
-    <SolidColorBrush x:Key="BackgroundPages" Color="Black"/>
-    <SolidColorBrush x:Key="TextForeground" Color="White"/>
+    <SolidColorBrush x:Key="BackgroundPages" Color="#1E2A32"/>
+    <SolidColorBrush x:Key="TextForeground" Color="#444B54"/>
     <SolidColorBrush x:Key="TextBoxForeground" Color="Black"/>
     <SolidColorBrush x:Key="ButtonHoverForeground" Color="White"/>
     <SolidColorBrush x:Key="TextBackground" Color="White"/>
+
+    <SolidColorBrush x:Key="Background" Color="#1E2A32"/>
+    <SolidColorBrush x:Key="Main_Panel" Color="#2A3C46"/>
+    <SolidColorBrush x:Key="Big_text" Color="#D6F4FF"/>
+    <SolidColorBrush x:Key="Main_Text" Color="#E4E8EB"/>
+    <SolidColorBrush x:Key="Sec_text" Color="#A1B4BF"/>
+    <SolidColorBrush x:Key="Main_Buttons" Color="#33B8B1"/>
+    <SolidColorBrush x:Key="Sec_Buttons" Color="#E65A4F"/>
+    <SolidColorBrush x:Key="Text_Input" Color="#324650"/>
+    <SolidColorBrush x:Key="Accent" Color="#4FC3C7"/>
+    <SolidColorBrush x:Key="ValidError_back" Color="#3B1E1E"/>
+    <SolidColorBrush x:Key="ValidError_Border" Color="#FFB3B3"/>
 </ResourceDictionary>

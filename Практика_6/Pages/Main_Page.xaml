@@ -51,8 +51,9 @@
             <Label>Всего Пациентов:</Label>
             <Label Grid.Column="1" Content="{Binding Pac, UpdateSourceTrigger=PropertyChanged}"></Label>
         </Grid>
-        <ListView  Grid.Row="3" ItemsSource="{Binding Pacients}" SelectedItem="{Binding SelectedPac}">
-            <ListView.ItemTemplate>
+        <ListView  Grid.Row="3" ItemsSource="{Binding Pacients}" SelectedItem="{Binding SelectedPac}"
+                   ItemContainerStyle="{DynamicResource CustomListViewItemStyle}">
+            <ListView.ItemTemplate >
                 <DataTemplate>
                     <StackPanel>
                         <StackPanel Orientation="Horizontal">
@@ -98,10 +99,10 @@
                 <ColumnDefinition Width="*"/>
                 <ColumnDefinition Width="*"/>
             </Grid.ColumnDefinitions>
-            <Button Click="Create_pat" Style="{DynamicResource Add_Button}" >Создать пациента</Button>
-            <Button Grid.Column="1" Click="Start_Rec">Начать прием</Button>
-            <Button Grid.Column="2" Click="Change_Inf">Изменить информацию</Button>
-            <Button Grid.Column="3" Click="Delete_Pac"  Style="{DynamicResource Delete_button}">Удалить пациента</Button>
+            <Button Style="{DynamicResource Add_Button}" MinHeight="40" Click="Create_pat" >Создать пациента</Button>
+            <Button MinHeight="40" Grid.Column="1" Click="Start_Rec">Начать прием</Button>
+            <Button MinHeight="40" Grid.Column="2" Click="Change_Inf">Изменить информацию</Button>
+            <Button Style="{DynamicResource Delete_button}" MinHeight="40" Grid.Column="3" Click="Delete_Pac"  >Удалить пациента</Button>
         </Grid>
     </Grid>
 </Page>

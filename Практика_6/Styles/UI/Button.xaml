@@ -3,7 +3,7 @@
     <Style TargetType="Button" >
         <Setter  Property="FontSize" Value="14"/>
         <Setter Property="Foreground" Value="{DynamicResource ButtonForeground}"/>
-        <Setter Property="Background" Value="{DynamicResource ButtonBackground}"/>
+        <Setter Property="Background" Value="{DynamicResource Main_Buttons}"/>
         <Setter Property="HorizontalContentAlignment" Value="Center"/>
         <Setter Property="VerticalContentAlignment" Value="Center"/>
         <Setter Property="MinHeight" Value="30"/>
@@ -20,7 +20,7 @@
         </Setter>
         <Style.Triggers>
             <Trigger Property="IsMouseOver" Value="True">
-                <Setter Property="Background" Value="{DynamicResource ButtonHover}"/>
+                <Setter Property="Background" Value="{DynamicResource Accent}"/>
                 <Setter Property="Foreground" Value="{DynamicResource ButtonHoverForeground}"/>
             </Trigger>
             <Trigger Property="IsPressed" Value="True">
@@ -52,7 +52,7 @@
         </Setter>
         <Style.Triggers>
             <Trigger Property="IsMouseOver" Value="True">
-                <Setter Property="Background" Value="LightGreen"/>
+                <Setter Property="Background" Value="{DynamicResource Accent}"/>
                 <Setter Property="Foreground" Value="{DynamicResource ButtonHoverForeground}"/>
             </Trigger>
             <Trigger Property="IsPressed" Value="True">
@@ -63,7 +63,7 @@
     <Style TargetType="Button" x:Key="Delete_button" >
         <Setter Property="FontSize" Value="14"/>
         <Setter Property="Foreground" Value="White"/>
-        <Setter Property="Background" Value="Red"/>
+        <Setter Property="Background" Value="#E65A4F"/>
         <Setter Property="Template">
             <Setter.Value>
                 <ControlTemplate TargetType="Button">
@@ -79,7 +79,7 @@
         </Setter>
         <Style.Triggers>
             <Trigger Property="IsMouseOver" Value="True">
-                <Setter Property="Background" Value="{DynamicResource ButtonHover}"/>
+                <Setter Property="Background" Value="{DynamicResource Accent}"/>
                 <Setter Property="Foreground" Value="{DynamicResource ButtonHoverForeground}"/>
             </Trigger>
             <Trigger Property="IsPressed" Value="True">
